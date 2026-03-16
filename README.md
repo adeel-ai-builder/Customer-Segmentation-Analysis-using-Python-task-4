@@ -54,21 +54,28 @@ Data Visualization
 Jupyter / Python Scripts
 
 ## Project Structure
+
 customer-segmentation-analysis/
 
-│
 ├── data/
+
 │   └── cleaned_telco_customer_churn.csv
+
 │
 ├── scripts/
+
 │   └── customer_segmentation.py
+
 │
 ├── outputs/
+
 │   ├── tenure_distribution_chart.png
+
 │   └── monthly_charges_bar_chart.png
+
 │
 ├── README.md
-└── requirements.txt
+
 ## Methodology
 
 ### 1 Data Loading
